@@ -1,0 +1,252 @@
+<!DOCTYPE html>      
+<html lang="en">      
+<head>      
+  <meta charset="UTF-8">      
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">      
+  <title>Home | Modern Investment</title>      
+  <link rel="icon" href="favicon.ico">      
+  <!-- Google Fonts -->      
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">      
+  <!-- Animate.css for animations -->      
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>      
+  <style>      
+    :root {      
+      --primary-color: #FFA500; /* light orange */      
+      --bg-color: #ffffff;      
+      --text-color: #333333;      
+      --header-height: 70px;      
+    }      
+    * {      
+      box-sizing: border-box;      
+      margin: 0;      
+      padding: 0;      
+      font-family: 'Inter', sans-serif;      
+    }      
+    body {      
+      background: var(--bg-color);      
+      color: var(--text-color);      
+      line-height: 1.6;      
+    }      
+      
+    /* Header */      
+    header {      
+      height: var(--header-height);      
+      display: flex;      
+      justify-content: space-between;      
+      align-items: center;      
+      padding: 0 2rem;      
+      background: var(--bg-color);      
+      position: sticky;      
+      top: 0;      
+      z-index: 1000;      
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);      
+    }      
+    header .logo {      
+      font-size: 1.5rem;      
+      font-weight: 700;      
+      color: var(--primary-color);      
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    header .logo small {
+      font-size: 0.8rem;
+      font-weight: 400;
+      color: #555555;
+    }      
+    header .signup-btn {      
+      background: var(--primary-color);      
+      color: #fff;      
+      padding: 0.5rem 1.2rem;      
+      border-radius: 25px;      
+      transition: transform 0.3s ease, box-shadow 0.3s ease;      
+      text-decoration: none;      
+    }      
+    header .signup-btn:hover {      
+      transform: scale(1.05);      
+      box-shadow: 0 4px 15px rgba(255,165,0,0.4);      
+    }      
+      
+    /* Hero Section */      
+    .hero {      
+      display: flex;      
+      flex-direction: column;      
+      justify-content: center;      
+      align-items: center;      
+      text-align: center;      
+      min-height: calc(100vh - var(--header-height));      
+      padding: 2rem;      
+      background: linear-gradient(135deg, #fff5e6 0%, #fff 100%);      
+    }      
+    .hero h1 {      
+      font-size: 3rem;      
+      font-weight: 700;      
+      margin-bottom: 1rem;      
+      color: var(--primary-color);      
+    }      
+    .hero p {      
+      font-size: 1.2rem;      
+      margin-bottom: 2rem;      
+      color: #555555;      
+    }      
+    .hero .hero-btn {      
+      background: var(--primary-color);      
+      color: #fff;      
+      padding: 0.8rem 2rem;      
+      border-radius: 25px;      
+      font-weight: 600;      
+      text-decoration: none;      
+      transition: transform 0.3s ease, box-shadow 0.3s ease;      
+    }      
+    .hero .hero-btn:hover {      
+      transform: scale(1.05);      
+      box-shadow: 0 6px 20px rgba(255,165,0,0.4);      
+    }      
+      
+    /* Features Section */      
+    .features {      
+      display: flex;      
+      flex-wrap: wrap;      
+      justify-content: center;      
+      padding: 4rem 2rem;      
+      gap: 2rem;      
+    }      
+    .feature-card {      
+      background: #fff;      
+      border-radius: 15px;      
+      padding: 2rem;      
+      width: 300px;      
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);      
+      transition: transform 0.3s ease, box-shadow 0.3s ease;      
+    }      
+    .feature-card:hover {      
+      transform: translateY(-10px);      
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);      
+    }      
+    .feature-card h3 {      
+      color: var(--primary-color);      
+      margin-bottom: 1rem;      
+    }      
+      
+    /* Footer */      
+    footer {      
+      background: #fff5e6;      
+      padding: 1.5rem 2rem;      
+      text-align: center;      
+      font-size: 0.9rem;      
+      color: #555555;      
+      margin-top: 2rem;      
+    }      
+      
+    /* WhatsApp Icon */      
+    .whatsapp {      
+      position: fixed;      
+      bottom: 20px;      
+      right: 20px;      
+      width: 60px;      
+      height: 60px;      
+      border-radius: 50%;      
+      display: flex;      
+      justify-content: center;      
+      align-items: center;      
+      background: #25D366;      
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);      
+      transition: transform 0.3s ease;      
+      z-index: 1000;      
+    }      
+    .whatsapp img {      
+      width: 32px;      
+      height: 32px;      
+    }      
+    .whatsapp:hover {      
+      transform: scale(1.1);      
+    }      
+      
+    /* Responsive */      
+    @media(max-width:768px){      
+      .features {      
+        flex-direction: column;      
+        align-items: center;      
+      }      
+      .hero h1 {      
+        font-size: 2.2rem;      
+      }      
+    }      
+  </style>      
+</head>      
+<body>      
+  <!-- Header -->      
+  <header>      
+    <div class="logo">
+      InvestPro<br>
+      <small>Roshan Pakistan</small>
+    </div>      
+    <a href="signup.html" class="signup-btn">Sign Up</a>      
+  </header>      
+      
+  <!-- Hero Section -->      
+  <section class="hero animate__animated animate__fadeIn">      
+    <h1>Grow Your Investment Easily</h1>      
+    <p>Join thousands of users earning daily passive income. Simple, secure, and modern investment platform.</p>      
+    <a href="signup.html" class="hero-btn animate__animated animate__pulse animate__infinite">Get Started</a>      
+  </section>      
+      
+  <!-- Features -->      
+  <section class="features">      
+    <div class="feature-card animate__animated animate__fadeInUp">      
+      <h3>Secure Platform</h3>      
+      <p>All transactions are secured with top-level encryption and Firebase integration.</p>      
+    </div>      
+    <div class="feature-card animate__animated animate__fadeInUp animate__delay-1s">      
+      <h3>Fast Withdrawals</h3>      
+      <p>Withdraw your earnings instantly with admin-approved verification.</p>      
+    </div>      
+    <div class="feature-card animate__animated animate__fadeInUp animate__delay-2s">      
+      <h3>Referral Bonus</h3>      
+      <p>Invite friends and earn extra bonuses directly in your dashboard.</p>      
+    </div>      
+  </section>      
+      
+  <!-- FAQ -->      
+  <section class="features">      
+    <div class="feature-card animate__animated animate__fadeInUp">      
+      <h3>How do I invest?</h3>      
+      <p>Sign up, choose a plan, deposit funds, and start earning daily returns.</p>      
+    </div>      
+    <div class="feature-card animate__animated animate__fadeInUp animate__delay-1s">      
+      <h3>Is it safe?</h3>      
+      <p>Yes! We use Firebase security rules, HTTPS, and admin monitoring for your safety.</p>      
+    </div>      
+  </section>      
+      
+  <!-- Footer -->      
+  <footer>      
+    &copy; 2025 InvestPro. All rights reserved.      
+  </footer>      
+      
+  <!-- WhatsApp Icon -->      
+  <a href="https://whatsapp.com/channel/0029VbBAyxH9Gv7TYVBwHe37" target="_blank" class="whatsapp">      
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">      
+  </a>      
+      
+  <!-- Firebase -->      
+  <script type="module">      
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js";      
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.5.0/firebase-analytics.js";      
+      
+    const firebaseConfig = {      
+      apiKey: "AIzaSyC-VDLeGkVEHRx3bu1SUAwvv8t6Y6Fz0Dg",      
+      authDomain: "khanbaba-2d4e5.firebaseapp.com",      
+      databaseURL: "https://khanbaba-2d4e5-default-rtdb.firebaseio.com",      
+      projectId: "khanbaba-2d4e5",      
+      storageBucket: "khanbaba-2d4e5.appspot.com",      
+      messagingSenderId: "343135387714",      
+      appId: "1:343135387714:web:5fe330414f19546885eddb",      
+      measurementId: "G-0EPPEJ4GVP"      
+    };      
+      
+    const app = initializeApp(firebaseConfig);      
+    const analytics = getAnalytics(app);      
+  </script>      
+</body>      
+</html>
