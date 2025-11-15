@@ -77,9 +77,11 @@ main{flex:1;}
   gap:0.5rem;
   border-radius:10px;
   max-width:400px;
+  word-break: break-word; /* ensure long numbers wrap */
 }
 .payment-method-box span{
   font-weight:600;
+  word-break: break-word; /* extra safety */
 }
 .copy-btn{
   padding:0.3rem 0.6rem;
@@ -326,15 +328,16 @@ function fetchPaymentMethods(){
   get(ref(db,'admin/investMethods')).then(snap=>{
     const method = snap.val();
     if(method){
+      // Use <pre> to preserve number formatting and avoid breaking layout
       paymentMethodsBox.innerHTML = `
         <div><strong>Type:</strong> ${method.type}</div>
         <div><strong>Name:</strong> ${method.name}</div>
-        <div style="display:flex;align-items:center;gap:0.5rem;">
-          <strong>Number:</strong> <span id="copyNumber">${method.number}</span>
+        <div style="display:flex;align-items:center;gap:0.5rem; flex-wrap:wrap;">
+          <strong>Number:</strong>
+          <pre id="copyNumber" style="margin:0; font-family:inherit;">${method.number}</pre>
           <button id="copyBtn" class="copy-btn">Copy</button>
         </div>
       `;
-      // Attach click listener after rendering
       const copyBtn = document.getElementById('copyBtn');
       copyBtn.addEventListener('click', ()=>{
         const number = document.getElementById('copyNumber').innerText;
